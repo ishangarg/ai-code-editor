@@ -1,0 +1,33 @@
+{
+    "compilerOptions": {
+      /* Basic Options */
+      "target": "ESNext",
+      "module": "ESNext",
+      "lib": ["DOM", "DOM.Iterable", "ESNext"],
+  
+      /* JSX / React */
+      "jsx": "react-jsx",
+      "jsxImportSource": "react",
+  
+      /* Module Resolution */
+      "moduleResolution": "Node",
+      "resolveJsonModule": true,
+      "esModuleInterop": true,
+      "allowSyntheticDefaultImports": true,
+      "isolatedModules": true,
+  
+      /* Type Safety */
+      "strict": true,
+      "skipLibCheck": true,
+      "forceConsistentCasingInFileNames": true,
+  
+      /* Output */
+      "noEmit": true,
+  
+      /* Ensure React typings are loaded */
+      "types": ["react", "react-dom"]
+    },
+    "include": ["src"],
+    "exclude": ["node_modules", "dist"]
+  }
+  
